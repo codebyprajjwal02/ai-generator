@@ -16,7 +16,7 @@
  }
  :root{
   --primary-bg:black;
-  --secondary-bg:black;
+  --secondary-bg:rgb(0, 0, 0);
   --text-bg:black; 
  }
  .sp-text{
